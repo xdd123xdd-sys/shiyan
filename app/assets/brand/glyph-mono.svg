@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+<!-- Shiyan placeholder glyph (neutral mark, monochrome). Original brand art removed for this fork. -->
+<path id="body" fill="currentColor" d="M54 28C68.36 28 80 39.64 80 54C80 68.36 68.36 80 54 80C39.64 80 28 68.36 28 54C28 39.64 39.64 28 54 28Z"/>
+<path id="bubble-layer" fill="currentColor" d="M80 24C85.52 24 90 28.48 90 34C90 39.52 85.52 44 80 44C74.48 44 70 39.52 70 34C70 28.48 74.48 24 80 24Z"/>
+</svg>

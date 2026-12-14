@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+<!-- Shiyan placeholder glyph (neutral mark). The original brand art has been removed for this fork. app/tool/make_brand_mark.py turns these files into app/lib/ui/shell/brand_glyph.g.dart. -->
+<defs><linearGradient id="tail" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="78" y2="78"><stop offset="0" stop-color="#5B8DEF"/><stop offset="1" stop-color="#3557C7"/></linearGradient><linearGradient id="fin" gradientUnits="userSpaceOnUse" x1="34" y1="70" x2="46" y2="58"><stop offset="0" stop-color="#6C93F2"/><stop offset="1" stop-color="#3F63D6"/></linearGradient><radialGradient id="belly" gradientUnits="userSpaceOnUse" cx="54" cy="60" r="16"><stop offset="0" stop-color="#8FA6F2"/><stop offset="1" stop-color="#6E86E0"/></radialGradient><radialGradient id="bubble" gradientUnits="userSpaceOnUse" cx="80" cy="34" r="10"><stop offset="0" stop-color="#9DB4F5"/><stop offset="1" stop-color="#5B78DE"/></radialGradient></defs>
+<path id="body" fill="url(#tail)" d="M54 28C68.36 28 80 39.64 80 54C80 68.36 68.36 80 54 80C39.64 80 28 68.36 28 54C28 39.64 39.64 28 54 28Z"/>
+<path id="fin-layer" fill="url(#fin)" d="M40 58C43.31 58 46 60.69 46 64C46 67.31 43.31 70 40 70C36.69 70 34 67.31 34 64C34 60.69 36.69 58 40 58Z"/>
+<path id="belly-layer" fill="url(#belly)" d="M54 44C62.84 44 70 51.16 70 60C70 68.84 62.84 76 54 76C45.16 76 38 68.84 38 60C38 51.16 45.16 44 54 44Z"/>
+<path id="bubble-layer" fill="url(#bubble)" d="M80 24C85.52 24 90 28.48 90 34C90 39.52 85.52 44 80 44C74.48 44 70 39.52 70 34C70 28.48 74.48 24 80 24Z"/>
+</svg>
